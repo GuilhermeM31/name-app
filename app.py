@@ -2,7 +2,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import streamlit as st
 
-st.set_page_config(page_title="Para você ❤️", page_centered=True)
+st.set_page_config(page_title="Para você ❤️", layout="centered")
 
 st.title("❤️")
 
